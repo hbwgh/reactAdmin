@@ -134,8 +134,14 @@ const UserManagement = () => {
   );
 
   return (
-    <Card style={{ maxWidth: 1200, margin: '24px auto' }}>
-      <Row gutter={[16, 16]} style={{ marginBottom: 16 }}>
+    <div className="user-management-page">
+      <div className="page-header">
+        <h1 className="page-title">用户管理</h1>
+        <p className="page-description">管理系统用户信息，包括添加、编辑和删除用户</p>
+      </div>
+      
+      <Card className="user-table-card">
+      <Row gutter={[16, 16]} className="user-table-header">
         <Col flex="auto">
           <Title level={2}>用户管理</Title>
         </Col>
@@ -212,6 +218,7 @@ const UserManagement = () => {
         </Form>
       </Modal>
     </Card>
+    </div>
   );
 };
 

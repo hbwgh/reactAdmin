@@ -1,0 +1,86 @@
+.dashboard-page {
+  padding: 0;
+}
+
+.page-header {
+  margin-bottom: 24px;
+}
+
+.page-title {
+  margin: 0 0 8px 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.85);
+}
+
+.page-description {
+  margin: 0;
+  color: rgba(0, 0, 0, 0.45);
+  font-size: 14px;
+}
+
+.statistics-row {
+  margin-bottom: 24px;
+}
+
+.statistic-card {
+  border-radius: 8px;
+  transition: all 0.3s;
+  height: 100%;
+}
+
+.statistic-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.statistic-trend {
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.visit-chart {
+  padding: 16px 0;
+}
+
+.visit-bar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.visit-day {
+  width: 50px;
+  font-size: 13px;
+  color: rgba(0, 0, 0, 0.65);
+}
+
+.visit-bar .ant-progress {
+  flex: 1;
+  margin: 0 12px;
+}
+
+.visit-count {
+  width: 50px;
+  text-align: right;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.85);
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 20px;
+  }
+
+  .visit-day {
+    width: 40px;
+    font-size: 12px;
+  }
+
+  .visit-count {
+    width: 40px;
+    font-size: 12px;
+  }
+}

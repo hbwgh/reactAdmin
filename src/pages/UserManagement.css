@@ -1,0 +1,40 @@
+.user-management-page {
+  padding: 0;
+}
+
+.user-table-card {
+  border-radius: 8px;
+}
+
+.user-table-header {
+  margin-bottom: 24px;
+}
+
+.user-table-card .page-header {
+  margin-bottom: 24px;
+}
+
+.user-table-card .page-title {
+  margin: 0 0 8px 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.85);
+}
+
+.user-table-card .page-description {
+  margin: 0;
+  color: rgba(0, 0, 0, 0.45);
+  font-size: 14px;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  .user-table-header {
+    flex-direction: column;
+  }
+  
+  .user-table-header .ant-input {
+    width: 100% !important;
+    margin-bottom: 12px;
+  }
+}

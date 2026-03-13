@@ -1,15 +1,14 @@
 import React from 'react';
 import { ConfigProvider } from 'antd';
 import zhCN from 'antd/locale/zh_CN';
-import UserManagement from './pages/UserManagement';
+import AppRoutes from './AppRoutes';
+import 'antd/dist/reset.css';
 import './App.css';
 
 function App() {
   return (
     <ConfigProvider locale={zhCN}>
-      <div className="App">
-        <UserManagement />
-      </div>
+      <AppRoutes />
     </ConfigProvider>
   );
 }
